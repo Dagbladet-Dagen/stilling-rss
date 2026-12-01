@@ -5,7 +5,22 @@
     <link>https://stilling.dagen.no/</link>
     <description>Publisert siden 27.11.2026 kl. 05:00, nyeste først</description>
     <language>nb</language>
-    <lastBuildDate>Fri, 27 Nov 2026 14:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:23:54 +0000</lastBuildDate>
     <atom:link href="https://dagbladet-dagen.github.io/stilling-rss/stillinger.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[Daglig leder]]></title>
+      <link>https://stilling.dagen.no/stillinger/daglig-leder/1693239</link>
+      <guid isPermaLink="false">https://stilling.dagen.no/a/1693239</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:14 +0100</pubDate>
+      <description><![CDATA[Daglig leder har det overordnede ansvaret for driften av virksomheten. Det er egen rektor for både grunnskolen og for videregående som rapporterer til daglig leder. Det samme gjelder avdelingslederne for driftsavdelingene. Val er en svært spennende og allsidig virksomhet og har i tillegg til skolene både internat, gårdsdrift, akvaavdeling, kjøkken, eiendom, administrasjon og selskapet Val FoU AS.]]></description>
+      <dc:creator><![CDATA[Val skoler]]></dc:creator>
+      <enclosure url="https://image.dagen.no/1693254.jpg?imageId=1693254&amp;panox=0&amp;panow=100&amp;panoy=0&amp;panoh=100&amp;heighty=0&amp;heightx=0&amp;heightw=100&amp;heighth=100&amp;width=1200&amp;height=675&amp;format=jpg" length="0" type="image/jpeg" />
+      <media:content url="https://image.dagen.no/1693254.jpg?imageId=1693254&amp;panox=0&amp;panow=100&amp;panoy=0&amp;panoh=100&amp;heighty=0&amp;heightx=0&amp;heightw=100&amp;heighth=100&amp;width=1200&amp;height=675&amp;format=jpg" medium="image" type="image/jpeg" width="1200" height="675"><media:title><![CDATA[]]></media:title></media:content>
+      <nl:extra1>https://dagen.labrador.media/_img/img.jpg?imageId=1693253&amp;width=600</nl:extra1>
+      <nl:extra2><![CDATA[Frist 4. januar]]></nl:extra2>
+      <nl:extra3><![CDATA[Nærøysund]]></nl:extra3>
+      <nl:extra4><![CDATA[100 %]]></nl:extra4>
+      <nl:extra5><![CDATA[Fast]]></nl:extra5>
+    </item>
   </channel>
 </rss>
