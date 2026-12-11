@@ -3,24 +3,9 @@
   <channel>
     <title>Dagen Stilling: nye stillinger</title>
     <link>https://stilling.dagen.no/</link>
-    <description>Publisert siden 04.12.2026 kl. 05:00, nyeste først</description>
+    <description>Publisert siden 11.12.2026 kl. 05:00, nyeste først</description>
     <language>nb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:58:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:52:07 +0000</lastBuildDate>
     <atom:link href="https://dagbladet-dagen.github.io/stilling-rss/stillinger.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title><![CDATA[Daglig leder]]></title>
-      <link>https://stilling.dagen.no/stillinger/daglig-leder/1698852</link>
-      <guid isPermaLink="false">https://stilling.dagen.no/a/1698852</guid>
-      <pubDate>Tue, 08 Dec 2026 19:53:38 +0100</pubDate>
-      <description><![CDATA[Tverrkirkelig har en god grunnmur og et betydelig potensial for videre utvikling. Ny daglig leder skal gi tydelig retning, sikre stødig drift og styrke organisasjonens evne til enhetsarbeid i det kirkelige landskapet.]]></description>
-      <dc:creator><![CDATA[Tverrkirkelig]]></dc:creator>
-      <enclosure url="https://image.dagen.no/1698855.jpg?imageId=1698855&amp;panow=100&amp;panoy=0&amp;panox=0&amp;panoh=100&amp;heighth=100&amp;heightw=100&amp;heighty=0&amp;heightx=0&amp;width=1200&amp;height=675&amp;format=jpg" length="0" type="image/jpeg" />
-      <media:content url="https://image.dagen.no/1698855.jpg?imageId=1698855&amp;panow=100&amp;panoy=0&amp;panox=0&amp;panoh=100&amp;heighth=100&amp;heightw=100&amp;heighty=0&amp;heightx=0&amp;width=1200&amp;height=675&amp;format=jpg" medium="image" type="image/jpeg" width="1200" height="675"><media:title><![CDATA[Fem deltakere smiler sammen med kopper og navneskilt under GF Lederhelg.]]></media:title></media:content>
-      <nl:extra1>https://dagen.labrador.media/_img/img.jpg?imageId=1698856&amp;width=800</nl:extra1>
-      <nl:extra2><![CDATA[Frist 20. januar]]></nl:extra2>
-      <nl:extra3><![CDATA[Bergen eller annet sted i Norge]]></nl:extra3>
-      <nl:extra4><![CDATA[40-80 %]]></nl:extra4>
-      <nl:extra5><![CDATA[Fast]]></nl:extra5>
-    </item>
   </channel>
 </rss>
