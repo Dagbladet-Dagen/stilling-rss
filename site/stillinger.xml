@@ -5,7 +5,22 @@
     <link>https://stilling.dagen.no/</link>
     <description>Publisert siden 11.12.2026 kl. 05:00, nyeste først</description>
     <language>nb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:22:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:52:40 +0000</lastBuildDate>
     <atom:link href="https://dagbladet-dagen.github.io/stilling-rss/stillinger.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[Administrasjonsleder]]></title>
+      <link>https://stilling.dagen.no/stillinger/administrasjonsleder/1702949</link>
+      <guid isPermaLink="false">https://stilling.dagen.no/a/1702949</guid>
+      <pubDate>Thu, 17 Dec 2026 07:19:33 +0100</pubDate>
+      <description><![CDATA[Fjellheim Bibelskole søker administrasjonsleder i 100 % fast stilling, med ønsket tiltredelse i mai eller juni 2027.]]></description>
+      <dc:creator><![CDATA[Fjellheim Bibelskole]]></dc:creator>
+      <enclosure url="https://image.dagen.no/1702968.jpg?imageId=1702968&amp;panox=0&amp;panow=100&amp;panoh=100&amp;panoy=0&amp;heighty=0&amp;heightx=16.88&amp;heightw=41.43&amp;heighth=100&amp;width=1200&amp;height=675&amp;format=jpg" length="0" type="image/jpeg" />
+      <media:content url="https://image.dagen.no/1702968.jpg?imageId=1702968&amp;panox=0&amp;panow=100&amp;panoh=100&amp;panoy=0&amp;heighty=0&amp;heightx=16.88&amp;heightw=41.43&amp;heighth=100&amp;width=1200&amp;height=675&amp;format=jpg" medium="image" type="image/jpeg" width="1200" height="675"><media:title><![CDATA[Silhuetter av turgåere på en fjelltopp med sol over en tåkefylt fjelldal.]]></media:title></media:content>
+      <nl:extra1>https://images.squarespace-cdn.com/content/v1/5bc6f0e3f8135a16b1e8be69/5eb7fe42-2394-4889-8aee-786436775179/FHBS+-+Logo+-+Horisontal+-+XStor.png</nl:extra1>
+      <nl:extra2><![CDATA[Frist 7. januar]]></nl:extra2>
+      <nl:extra3><![CDATA[Tromsø]]></nl:extra3>
+      <nl:extra4><![CDATA[100 %]]></nl:extra4>
+      <nl:extra5><![CDATA[Fast]]></nl:extra5>
+    </item>
   </channel>
 </rss>
